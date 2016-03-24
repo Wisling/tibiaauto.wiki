@@ -1,4 +1,4 @@
-
+<pre><code>
 //10.82
 /*
 int funAddr_tibiaPrintText =			0x495CF0;
@@ -364,4 +364,4 @@ int callAddr_ShouldParseRecv01 =		0x4813A2;
    int callAddr_Encrypt01 =				0x5411A3;
    int callAddr_Decrypt01 =				0x541799;
    int callAddr_ShouldParseRecv01 =		0x4812D2;
- */
+ */</code></pre>
