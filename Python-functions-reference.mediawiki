@@ -1,5 +1,7 @@
+https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_fun.cpp
+
 ==tareader==
-{| class="wikitable" style="font-size:12.7px;color:rgb(0,0,0);font-family:sans-serif;line-height:19.05px;"
+{| class="wikitable"
 !Function Name
 !Parameters
 !Description
@@ -260,8 +262,8 @@
 |(int x, int y, int z)
 |Returns the index of the item that is visibly on top of the relative position ''x,y,z'' in the Tibia client(the index of the item that would move if you dragged sometihng off the tile
 |}
-[[http://web.archive.org/web/20090815195723/http://www.tibiaauto.net/wiki/index.php?title=Python_Functions&action=edit&section=2 edit]]==tasender==
-{| class="wikitable" style="font-size:12.7px;color:rgb(0,0,0);font-family:sans-serif;line-height:19.05px;"
+==tasender==
+{|
 !Function Name
 !Parameters
 !Description
@@ -462,8 +464,9 @@
 |()
 |Simulates the pressing of the ESC key in Tibia
 |}
-[[http://web.archive.org/web/20090815195723/http://www.tibiaauto.net/wiki/index.php?title=Python_Functions&action=edit&section=3 edit]]==tamap==
-{| class="wikitable" style="font-size:12.7px;color:rgb(0,0,0);font-family:sans-serif;line-height:19.05px;"
+
+==tamap==
+{|
 !Function Name
 !Parameters
 !Description
@@ -532,7 +535,8 @@
 |()
 |Returns the current number of points being kept track of in the TA map
 |}
-[[http://web.archive.org/web/20090815195723/http://www.tibiaauto.net/wiki/index.php?title=Python_Functions&action=edit&section=4 edit]]==taregex==
+
+==taregex==
 {| class="wikitable" style="font-size:12.7px;color:rgb(0,0,0);font-family:sans-serif;line-height:19.05px;"
 !Function Name
 !Parameters
@@ -542,8 +546,9 @@
 |(int x,int y,int z)
 |Sets the TA map location as unexplored/blocking
 |}
-[[http://web.archive.org/web/20090815195723/http://www.tibiaauto.net/wiki/index.php?title=Python_Functions&action=edit&section=5 edit]]==taalice==
-{| class="wikitable" style="font-size:12.7px;color:rgb(0,0,0);font-family:sans-serif;line-height:19.05px;"
+
+==taalice==
+{|
 !Function Name
 !Parameters
 !Description
@@ -552,8 +557,9 @@
 |(string text,string id)
 |Will send a artificially created message to player with name ''id'' in response to ''text''
 |}
-[[http://web.archive.org/web/20090815195723/http://www.tibiaauto.net/wiki/index.php?title=Python_Functions&action=edit&section=6 edit]]==tacrstat==
-{| class="wikitable" style="font-size:12.7px;color:rgb(0,0,0);font-family:sans-serif;line-height:19.05px;"
+
+==tacrstat==
+{|
 !Function Name
 !Parameters
 !Description
