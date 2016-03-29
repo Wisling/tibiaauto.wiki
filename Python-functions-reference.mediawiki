@@ -1,7 +1,7 @@
 https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_fun.cpp
 
 ==tareader==
-{| class="wikitable"
+{|
 !Function Name
 !Parameters
 !Description
