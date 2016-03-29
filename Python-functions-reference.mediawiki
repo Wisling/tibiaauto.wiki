@@ -19,7 +19,7 @@ https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_f
 |Returns information for the container ''containerNr''
 |-
 |readContainerItem
-|(int containerNr,int pos)
+|(int containerNr, int pos)
 |Returns information for the item in ''containerNr'' at ''pos''
 |-
 |writeSelfLightPower
@@ -43,8 +43,8 @@ https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_f
 |Stops character movement and sets the goto coordinates to 0
 |-
 |writeGotoCoords
-|(int x,int y,int z)
-|Sets the goto coordinates to ''x'',''y'',''z''
+|(int x, int y, int z)
+|Sets the goto coordinates to ''x'', ''y'', ''z''
 |-
 |getLoggedCharNr
 |()
@@ -52,10 +52,10 @@ https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_f
 |-
 |getSelfEventFlags
 |()
-|Returns the condition flags for the character(fire,poison,logout block)
+|Returns the condition flags for the character(fire, poison, logout block)
 |-
 |writeVisibleCreatureName
-|(int chNr,string name)
+|(int chNr, string name)
 |Sets the in-game name of the creature ''chNr'' to ''name''
 |-
 |getTradeItemPartner
@@ -104,23 +104,23 @@ https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_f
 |-
 |mapGetPointItemsCount
 |(int x, int y, int z)
-|Returns the number of items at the relative coordinate ''x,y,z''
+|Returns the number of items at the relative coordinate ''x, y, z''
 |-
 |mapGetPointItemId
 |(int x, int y, int z, int stackNr)
-|Returns info for the item at position ''stackNr'' on relative coordinate ''x,y,z''
+|Returns info for the item at position ''stackNr'' on relative coordinate ''x, y, z''
 |-
 |mapSetPointItemsCount
-|(int x, int y, int z,int count)
-|Sets the number of items at the relative coordinate ''x,y,z'' to ''count''
+|(int x, int y, int z, int count)
+|Sets the number of items at the relative coordinate ''x, y, z'' to ''count''
 |-
 |mapSetPointItemId
 |(int x, int y, int z, int stackNr, int tileId)
-|Sets the item id at position ''stackNr'' on relative coordinate ''x,y,z'' to ''tileId''
+|Sets the item id at position ''stackNr'' on relative coordinate ''x, y, z'' to ''tileId''
 |-
 |mapGetPointItemExtraInfo
-|(int x, int y, int z, int stackNr,int extraPos)
-|Returns an extra integer for item at position ''stackNr'' on relative coordinate ''x,y,z''''extraPos''*4 bytes past item end(0 is itemId, 1 is quantity/charId, 2 is usually 0)'''
+|(int x, int y, int z, int stackNr, int extraPos)
+|Returns an extra integer for item at position ''stackNr'' on relative coordinate ''x, y, z''''extraPos''*4 bytes past item end(0 is itemId, 1 is quantity/charId, 2 is usually 0)'''
 |-
 |mapGetPointStackIndex
 |(int x, int y, int z, int stackNr)
@@ -135,7 +135,7 @@ https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_f
 |When walking by clicking on a point, sets the number of steps it thinks it needs to take before sending another walk packet to ''val''(max is 15)
 |-
 |setMemIntValue
-|(int address,int value)
+|(int address, int value)
 |Changes the 4-byte value of the number at ''address'' to ''value'' (0x01020304 saves as 04 03 02 01 which is appropriate for integers but not text)
 |-
 |getMemIntValue
@@ -163,11 +163,11 @@ https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_f
 |Returns TA's Patch version
 |-
 |writeCreatureLightPower
-|(int creatureNr,int value)
+|(int creatureNr, int value)
 |Sets the brightness for ''creatureNr'' to ''value''
 |-
 |writeCreatureLightColor
-|(int creatureNr,int value)
+|(int creatureNr, int value)
 |Sets the colour for ''creatureNr'' to ''value'' and accepts colours 0-255 used in [http://web.archive.org/web/20090815195723/http://www.tibiaauto.net/wiki/index.php/Enable_Light Enable_Light]
 |-
 |readCreatureLightPower
@@ -183,7 +183,7 @@ https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_f
 |Returns all '''tibiaauto-items.xml''' information for ''tileNr''
 |-
 |setGlobalVariable
-|(string name,string value)
+|(string name, string value)
 |Sets a global variable within TA to a certain string (internal values include "caveboot_halfsleep" and "caveboot_fullsleep" which can be set to "true" or "false")
 |-
 |getGlobalVariable
@@ -195,7 +195,7 @@ https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_f
 |Tibia keeps 10 *.map files in memory, this returns the map coordinates for the map store in slot ''nr'' along with the number of labels on the minimap
 |-
 |readMiniMapPoint
-|(int mapNr,int pointNr)
+|(int mapNr, int pointNr)
 |Returns an absolute coordinate and name of a label marked on minimap ''mapNr'' at index ''pointNr''
 |-
 |setMainWindowText
@@ -227,8 +227,8 @@ https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_f
 |Returns a value between 0 and 8 where 8 is connected, and 0 is disconnected. Other values signify a connection is in progress.
 |-
 |setXRayValues
-|(int v1,int v2)
-|Default is (7,2). Sets the above-ground floor index to 'v1' and the underground floor index to 'v2'
+|(int v1, int v2)
+|Default is (7, 2). Sets the above-ground floor index to 'v1' and the underground floor index to 'v2'
 |-
 |getXRayValue1
 |()
@@ -260,7 +260,7 @@ https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_f
 |-
 |mapGetPointTopPos
 |(int x, int y, int z)
-|Returns the index of the item that is visibly on top of the relative position ''x,y,z'' in the Tibia client(the index of the item that would move if you dragged sometihng off the tile
+|Returns the index of the item that is visibly on top of the relative position ''x, y, z'' in the Tibia client(the index of the item that would move if you dragged sometihng off the tile
 |}
 ==tasender==
 {|
@@ -269,44 +269,44 @@ https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_f
 !Description
 |-
 |useWithObjectFromFloorOnFloor
-|(int sourceObjectId,int sourceX,int sourceY,int sourceZ,int targetObjectId,int targetX,int targetY,int targetZ, int method=2)
-|This uses item ''sourceObjectId'' on ground tile ''sourceX,sourceY,sourceZ'' on another object ''targetObjectId'' on''targetX,targetY,tragetZ''. (Like using a fishing rod placed underneath you on water)
+|(int sourceObjectId, int sourceX, int sourceY, int sourceZ, int targetObjectId, int targetX, int targetY, int targetZ, int method=2)
+|This uses item ''sourceObjectId'' on ground tile ''sourceX, sourceY, sourceZ'' on another object ''targetObjectId'' on''targetX, targetY, tragetZ''. (Like using a fishing rod placed underneath you on water)
 |-
 |useWithObjectFromFloorInContainer
-|(int sourceObjectId,int sourceX,int sourceY,int sourceZ,int targetObjectId,int targetContNr,int targetPos, int method=2)
-|This uses item ''sourceObjectId'' on ground tile ''sourceX,sourceY,sourceZ'' on another object ''targetObjectId'' in''targetContainerNr'' at ''targetPos''. (Not used very often)
+|(int sourceObjectId, int sourceX, int sourceY, int sourceZ, int targetObjectId, int targetContNr, int targetPos, int method=2)
+|This uses item ''sourceObjectId'' on ground tile ''sourceX, sourceY, sourceZ'' on another object ''targetObjectId'' in''targetContainerNr'' at ''targetPos''. (Not used very often)
 |-
 |useWithObjectFromContainerInContainer
-|(int sourceObjectId,int sourceContNr,int sourcePos,int targetObjectId,int targetContNr,int targetPos, int method=2)
+|(int sourceObjectId, int sourceContNr, int sourcePos, int targetObjectId, int targetContNr, int targetPos, int method=2)
 |This uses item ''sourceObjectId'' in ''sourceContainerNr'' at ''sourcePos'' on another object ''targetObjectId'' in''targetContainerNr'' at ''targetPos''. (For carving ice cubes)
 |-
 |useWithObjectFromContainerOnFloor
-|(int sourceObjectId,int sourceContNr,int sourcePos,int targetObjectId,int targetX,int targetY,int targetZ, int method=2)
-|This uses item ''sourceObjectId'' in ''sourceContainerNr'' at ''sourcePos'' on another object ''targetObjectId'' on''targetX,targetY,tragetZ''. (Like using a fishing rod on water)
+|(int sourceObjectId, int sourceContNr, int sourcePos, int targetObjectId, int targetX, int targetY, int targetZ, int method=2)
+|This uses item ''sourceObjectId'' in ''sourceContainerNr'' at ''sourcePos'' on another object ''targetObjectId'' on''targetX, targetY, tragetZ''. (Like using a fishing rod on water)
 |-
 |useWithObjectOnFloor
-|(int sourceObjectId,int targetObjectId,int targetX,int targetY,int targetZ, int method=2)
-|This uses item ''sourceObjectId'' on another object ''targetObjectId'' on ''targetX,targetY,tragetZ'' from a closed backpack. (Like using a rune on a tile)
+|(int sourceObjectId, int targetObjectId, int targetX, int targetY, int targetZ, int method=2)
+|This uses item ''sourceObjectId'' on another object ''targetObjectId'' on ''targetX, targetY, tragetZ'' from a closed backpack. (Like using a rune on a tile)
 |-
 |useWithObjectInContainer
-|(int sourceObjectId,int targetObjectId,int contNr,int itemPos, int method=2)
+|(int sourceObjectId, int targetObjectId, int contNr, int itemPos, int method=2)
 |This uses item ''sourceObjectId'' on another object ''targetObjectId'' in ''targetContainerNr'' at ''targetPos'' from a closed backpack.
 |-
 |moveObjectFromFloorToFloor
-|(int objectId, int srcX, int srcY, int srcZ, int destX, int destY, int destZ,int quantity)
-|Moves ''quantity'' items ''objectId'' from location ''srcX,srcY,srcZ'' to location ''destX,destY,destZ''
+|(int objectId, int srcX, int srcY, int srcZ, int destX, int destY, int destZ, int quantity)
+|Moves ''quantity'' items ''objectId'' from location ''srcX, srcY, srcZ'' to location ''destX, destY, destZ''
 |-
 |moveObjectFromFloorToContainer
-|(int objectId,int sourceX,int sourceY,int sourceZ,int targetContNr,int targetPos,int quantity)
-|Drags ''quantity'' items ''objectId'' from location ''srcX,srcY,srcZ'' to ''targetContNr'' at ''targetPos''(Item automatically goes to first slot or gets put into a subcontainer)
+|(int objectId, int sourceX, int sourceY, int sourceZ, int targetContNr, int targetPos, int quantity)
+|Drags ''quantity'' items ''objectId'' from location ''srcX, srcY, srcZ'' to ''targetContNr'' at ''targetPos''(Item automatically goes to first slot or gets put into a subcontainer)
 |-
 |moveObjectBetweenContainers
-|(int objectId,int sourceContNr,int sourcePos,int targetContNr,int targetPos, int qty)
+|(int objectId, int sourceContNr, int sourcePos, int targetContNr, int targetPos, int qty)
 |Drags ''quantity'' items ''objectId'' from ''sourceContNr'' at ''sourcePos'' to ''targetContNr'' at ''targetPos''(Item automatically goes to first slot or gets put into a subcontainer)
 |-
 |moveObjectFromContainerToFloor
-|(int objectId, int contNr, int pos, int x,int y, int z, int quantity)
-|Drags ''quantity'' items ''objectId'' from ''sourceContNr'' at ''sourcePos'' to location ''x,y,z''(Item automatically goes to first slot or gets put into a subcontainer)
+|(int objectId, int contNr, int pos, int x, int y, int z, int quantity)
+|Drags ''quantity'' items ''objectId'' from ''sourceContNr'' at ''sourcePos'' to location ''x, y, z''(Item automatically goes to first slot or gets put into a subcontainer)
 |-
 |castRuneAgainstCreature
 |(int contNr, int itemPos, int runeObjectId, int creatureId, int method)
@@ -314,7 +314,7 @@ https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_f
 |-
 |castRuneAgainstHuman
 |(int contNr, int itemPos, int runeObjectId, int targetX, int targetY, int targetZ, int method)
-|Uses any item ''runeObjectId'' from ''contNr'' at ''itemPos'' to tile ''targetX,targetY,targetZ''
+|Uses any item ''runeObjectId'' from ''contNr'' at ''itemPos'' to tile ''targetX, targetY, targetZ''
 |-
 |useItemOnCreature
 |(int objectId, int creatureId)
@@ -326,7 +326,7 @@ https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_f
 |-
 |useItemFromFloorOnCreature
 |(int objectId, int x, int y, int z, int creatureId)
-|Uses item ''objectId'' from location ''x,y,z'' on ''creatureId''
+|Uses item ''objectId'' from location ''x, y, z'' on ''creatureId''
 |-
 |sendTAMessage
 |(string msg)
@@ -338,19 +338,19 @@ https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_f
 |-
 |useItemOnFloor
 |(int objectId, int x, int y, int z)
-|Uses an item ''objectId'' at location ''x,y,z''
+|Uses an item ''objectId'' at location ''x, y, z''
 |-
 |useItemInContainer
 |(int objectId, int contNr, int pos)
 |Uses an item ''objectId'' from ''contNr'' at ''itemPos''
 |-
 |openAutoContainerFromFloor
-|(int objectId,int x,int y,int z)
-|Opens a container ''objectId'' at location ''x,y,z'' and also returns the container number it opens in
+|(int objectId, int x, int y, int z)
+|Opens a container ''objectId'' at location ''x, y, z'' and also returns the container number it opens in
 |-
 |openContainerFromFloor
-|(int objectId,int x,int y,int z, int targetBag)
-|Opens a container ''objectId'' at location ''x,y,z'' as container number ''targetBag''
+|(int objectId, int x, int y, int z, int targetBag)
+|Opens a container ''objectId'' at location ''x, y, z'' as container number ''targetBag''
 |-
 |openAutoContainerFromContainer
 |(int objectId, int contNrFrom, int contPosFrom)
@@ -377,20 +377,20 @@ https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_f
 |Say a message ''buf'' through NPC chat to NPCs
 |-
 |npcBuy
-|(int objectId,int qty, int ignoreCap, int withBackpack)
+|(int objectId, int qty, int ignoreCap, int withBackpack)
 |Purchace ''qty'' items of ''objectId'' using parameters ''ignoreCap'' and ''withBackpack''. Only useful after saying "hi" to an NPC, "trade" is not necessary.
 |-
 |npcSell
-|(int objectId,int qty)
+|(int objectId, int qty)
 |Sell ''qty'' items of ''objectId''. Only useful after saying "hi" to an NPC, "trade" is not necessary.
 |-
 |tell
-|(string msg,string playerName)
+|(string msg, string playerName)
 |Send ''playerName'' a message ''msg'' through private chat
 |-
 |sayOnChan
-|(string msg, int channelId1,int channelId2)
-|Say ''msg'' by means of speech type ''channelId1''(say,yell,channel) with subtype ''channelId2'' (Summary [http://web.archive.org/web/20090815195723/http://www.tibiaauto.net/wiki/index.php/TA_Internal_Constants here])
+|(string msg, int channelId1, int channelId2)
+|Say ''msg'' by means of speech type ''channelId1''(say, yell, channel) with subtype ''channelId2'' (Summary [http://web.archive.org/web/20090815195723/http://www.tibiaauto.net/wiki/index.php/TA_Internal_Constants here])
 |-
 |logout
 |()
@@ -398,14 +398,14 @@ https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_f
 |-
 |walkOnTAMap
 |(int x, int y, int z)
-|Set a position ''x,y,z'' to walk to at any distance that is researched in TA
+|Set a position ''x, y, z'' to walk to at any distance that is researched in TA
 |-
 |closeContainer
 |(int contNr)
 |Close the container ''contNr''. The number of the backpacks you want to close should be kept track of when you open them
 |-
 |attackMode
-|(int mode,int follow)
+|(int mode, int follow)
 |Sends new attack style ''mode'' and run style ''follow'' to the Tibia server. Buttons will not change but you will act differently.
 |-
 |attack
@@ -433,12 +433,12 @@ https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_f
 |Sends a command to turn char down
 |-
 |sendCreatureInfo
-|(string name,string info1,string info2)
+|(string name, string info1, string info2)
 |Changes the client-sided name line, info line 1 and info line 2 (3 lines total) to ''name'', ''info1'', ''info2''respectively
 |-
 |look
-|(int x,int y, int z,int objectId)
-|Sends a requests to look at ''objectId'' at location ''x,y,z'' but this only works for the top item
+|(int x, int y, int z, int objectId)
+|Sends a requests to look at ''objectId'' at location ''x, y, z'' but this only works for the top item
 |-
 |ignoreLook
 |(int ignoreLookEnd)
@@ -472,7 +472,7 @@ https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_f
 !Description
 |-
 |removePointAvailable
-|(int x,int y,int z)
+|(int x, int y, int z)
 |Sets the TA map location as unexplored/blocking
 |-
 |prohPointClear
@@ -481,54 +481,54 @@ https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_f
 |-
 |prohPointAdd
 |(int x, int y, int z)
-|Makes location ''x,y,z'' a blocked point(used as a temporary indicator for creatures and players)
+|Makes location ''x, y, z'' a blocked point(used as a temporary indicator for creatures and players)
 |-
 |getPointUpDown
-|(int x,int y,int z)
+|(int x, int y, int z)
 |Returns the code for the type of level change tile (Summary [http://web.archive.org/web/20090815195723/http://www.tibiaauto.net/wiki/index.php/TA_Internal_Constants here])
 |-
 |getPointUpDownNoProh
-|(int x,int y,int z)
+|(int x, int y, int z)
 |Returns the code for the type of level change tile while ignoring prohibited points(Summary here)
 |-
 |setPointUpDown
-|(int x,int y,int z,int updown)
+|(int x, int y, int z, int updown)
 |Sets the location as a floor change tile indicate by ''updown''
 |-
 |getPrevPointZ
-|(int x,int y, int z)
-|Returns the z coordinate 1 square prior to ''x,y,z'' along the previously computed path
+|(int x, int y, int z)
+|Returns the z coordinate 1 square prior to ''x, y, z'' along the previously computed path
 |-
 |getPrevPointY
-|(int x,int y, int z)
-|Returns the y coordinate 1 square prior to ''x,y,z'' along the previously computed path
+|(int x, int y, int z)
+|Returns the y coordinate 1 square prior to ''x, y, z'' along the previously computed path
 |-
 |getPrevPointX
-|(int x,int y, int z)
-|Returns the x coordinate 1 square prior to ''x,y,z'' along the previously computed path
+|(int x, int y, int z)
+|Returns the x coordinate 1 square prior to ''x, y, z'' along the previously computed path
 |-
 |clearPrevPoint
 |()
-|Removes the coordinate 1 square prior to ''x,y,z'' along the previously computed path
+|Removes the coordinate 1 square prior to ''x, y, z'' along the previously computed path
 |-
 |setPrevPoint
-|(int x,int y,int z,int prevX, int prevY, int prevZ)
-|Sets the coordinate 1 square prior to ''x,y,z'' along the path you wish to keep track of
+|(int x, int y, int z, int prevX, int prevY, int prevZ)
+|Sets the coordinate 1 square prior to ''x, y, z'' along the path you wish to keep track of
 |-
 |clear
 |()
 |Resets all prohibited points, available tiles, and previously computer paths to a blank state
 |-
 |setPointAsAvailable
-|(int x,int y,int z)
+|(int x, int y, int z)
 |Sets the TA map location as walkable
 |-
 |isPointAvailable
-|(int x,int y,int z)
+|(int x, int y, int z)
 |Returns whether the TA map at location is walkable
 |-
 |isPointAvailableNoProh
-|(int x,int y,int z)
+|(int x, int y, int z)
 |Returns whether the TA map at location is walkable and is not in the prohibited point list
 |-
 |size
@@ -537,13 +537,13 @@ https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_f
 |}
 
 ==taregex==
-{| class="wikitable" style="font-size:12.7px;color:rgb(0,0,0);font-family:sans-serif;line-height:19.05px;"
+{| class="wikitable" style="font-size:12.7px;color:rgb(0, 0, 0);font-family:sans-serif;line-height:19.05px;"
 !Function Name
 !Parameters
 !Description
 |-
 |match
-|(int x,int y,int z)
+|(int x, int y, int z)
 |Sets the TA map location as unexplored/blocking
 |}
 
@@ -554,7 +554,7 @@ https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_f
 !Description
 |-
 |respond
-|(string text,string id)
+|(string text, string id)
 |Will send a artificially created message to player with name ''id'' in response to ''text''
 |}
 
@@ -581,7 +581,7 @@ https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_f
 |Crashes TA
 |}
 ==taitem==
-{| class="wikitable" style="font-size:12.7px;color:rgb(0,0,0);font-family:sans-serif;line-height:19.05px;"
+{| class="wikitable" style="font-size:12.7px;color:rgb(0, 0, 0);font-family:sans-serif;line-height:19.05px;"
 !Function Name
 !Parameters
 !Description
