@@ -580,7 +580,7 @@ https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_f
 |(int x, int y, int z, int rangeXY, int rangeZ)
 |Crashes TA
 |}
-[[http://web.archive.org/web/20090815195723/http://www.tibiaauto.net/wiki/index.php?title=Python_Functions&action=edit&section=7 edit]]==taitem==
+==taitem==
 {| class="wikitable" style="font-size:12.7px;color:rgb(0,0,0);font-family:sans-serif;line-height:19.05px;"
 !Function Name
 !Parameters
@@ -654,9 +654,8 @@ https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_f
 |()
 |Return the total number of loot items in the items.xml
 |}
-[[http://web.archive.org/web/20090815195723/http://www.tibiaauto.net/wiki/index.php?title=Python_Functions&action=edit&section=8 edit]]==takernel==
-
-{| class="wikitable" style="font-size:12.7px;color:rgb(0,0,0);font-family:sans-serif;line-height:19.05px;"
+==takernel==
+{|
 !Function Name
 !Parameters
 !Description
