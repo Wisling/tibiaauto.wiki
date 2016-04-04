@@ -661,32 +661,32 @@ https://github.com/Wisling/tibiaauto/blob/master/tibiaauto-kernel/PythonEngine_f
 !Description
 |-
 |startModule
-|(int nr)
-|Starts TA module number ''nr''
+|(string name)
+|Starts the given TA module
 |-
 |stopModule
-|(int nr)
-|Stops TA module number ''nr''
-|-
-|getModuleCount
-|()
-|Returns the number of TA modules
-|-
-|getModuleName
-|(int nr)
-|Returns the name of TA module number ''nr''
+|(string name)
+|Stops the given TA module
 |-
 |getModuleDesc
-|(int nr)
-|Returns the description within TA module number ''nr''
+|(string name)
+|Returns the description within given TA module
 |-
 |isModuleStarted
-|(int nr)
-|Returns whether or not TA module number ''nr'' is started
+|(string name)
+|Returns whether or not given TA module is started
 |-
 |getModuleVersion
-|(int nr)
-|Returns the version within TA module number ''nr''
+|(string name)
+|Returns the version within given TA module
+|-
+|getModuleParam
+|(string moduleName, string paramNamee)
+|Returns configuration parameter value of the given module
+|-
+|setModuleParam
+|(string moduleName, string paramName, string vaulue)
+|Sets configuration parameter value of the given module
 |-
 |startPythonModule
 |(int nr)
